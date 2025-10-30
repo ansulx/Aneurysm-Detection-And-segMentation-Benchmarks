@@ -1,0 +1,352 @@
+{
+  "experiment_info": {
+    "start_time": "2025-10-28T02:53:02.263518",
+    "data_path": "data/adam_dataset/raw",
+    "config": {
+      "dataset": {
+        "patch_size": [
+          64,
+          64,
+          64
+        ],
+        "overlap": 0.0,
+        "batch_size": 1,
+        "num_workers": 0,
+        "max_subjects": 5,
+        "max_patches_per_subject": 5
+      },
+      "training": {
+        "max_epochs": 5,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "patience": 2,
+        "accumulate_grad_batches": 2,
+        "precision": "16-mixed"
+      },
+      "memory": {
+        "limit_ratio": 0.6,
+        "cleanup_frequency": 3,
+        "force_cleanup": true
+      },
+      "timeout": {
+        "max_total_time_minutes": 60,
+        "max_model_time_minutes": 3,
+        "max_batch_time_seconds": 5,
+        "checkpoint_frequency": 3
+      },
+      "models": {
+        "enabled": [
+          "unet",
+          "unet3d",
+          "lightweight_unet3d",
+          "attention_unet",
+          "nnu_net",
+          "unetr",
+          "unetr_plus",
+          "swin_unetr",
+          "primus",
+          "slim_unetr",
+          "es_unet",
+          "rwkv_unet",
+          "mamba_unet",
+          "stacked_unet",
+          "multiscale_unet"
+        ],
+        "all_models": [
+          "unet",
+          "unet3d",
+          "lightweight_unet3d",
+          "attention_unet",
+          "nnu_net",
+          "unetr",
+          "unetr_plus",
+          "swin_unetr",
+          "primus",
+          "slim_unetr",
+          "es_unet",
+          "rwkv_unet",
+          "mamba_unet",
+          "stacked_unet",
+          "multiscale_unet"
+        ]
+      }
+    },
+    "end_time": "2025-10-28T03:22:00.189972",
+    "total_time_minutes": 28.965441211064658
+  },
+  "dataset_info": {
+    "total_subjects": 6,
+    "valid_subjects": 6,
+    "subjects_with_aneurysms": 6,
+    "missing_files": []
+  },
+  "model_results": {
+    "unet": {
+      "model_name": "unet",
+      "best_dice": 0.027902198919966738,
+      "final_metrics": {
+        "dice": 0.027902198919966738,
+        "iou": 0.014359095671599431,
+        "accuracy": 0.5517110824584961,
+        "sensitivity": 0.0224262207667777,
+        "specificity": 0.6645975696247594,
+        "precision": 0.03714767277896895,
+        "f1_score": 0.027902196569180797,
+        "hausdorff_distance": 19.095875437868642,
+        "surface_distance": 3.994262278695677,
+        "volume_similarity": 0.0
+      },
+      "epochs_completed": 5,
+      "training_time_minutes": 2.155637530485789
+    },
+    "unet3d": {
+      "model_name": "unet3d",
+      "best_dice": 0.014806352763526254,
+      "final_metrics": {
+        "dice": 0.014806352763526254,
+        "iou": 0.007514613911200967,
+        "accuracy": 0.7378721237182617,
+        "sensitivity": 0.008637694242513469,
+        "specificity": 0.9279429743987577,
+        "precision": 0.07299783881518176,
+        "f1_score": 0.0148063516118026,
+        "hausdorff_distance": 18.87980015437575,
+        "surface_distance": 3.451262081869193,
+        "volume_similarity": 0.0
+      },
+      "epochs_completed": 5,
+      "training_time_minutes": 2.141665744781494
+    },
+    "lightweight_unet3d": {
+      "model_name": "lightweight_unet3d",
+      "best_dice": 0.3005445112908539,
+      "final_metrics": {
+        "dice": 0.3005445112908539,
+        "iou": 0.2153968811035074,
+        "accuracy": 0.21540164947509766,
+        "sensitivity": 0.49999999999995537,
+        "specificity": 4.768371582031068e-06,
+        "precision": 0.2153968811035074,
+        "f1_score": 0.3005445091924671,
+        "hausdorff_distance": 19.509383082155274,
+        "surface_distance": 5.260443124969328,
+        "volume_similarity": 0.0
+      },
+      "epochs_completed": 3,
+      "training_time_minutes": 2.5304965734481812
+    },
+    "attention_unet": {
+      "model_name": "attention_unet",
+      "best_dice": 0.0,
+      "final_metrics": {},
+      "epochs_completed": 2,
+      "training_time_minutes": 0.8491825461387634
+    },
+    "nnu_net": {
+      "model_name": "nnu_net",
+      "best_dice": 0.025872998704338068,
+      "final_metrics": {
+        "dice": 0.025872998704338068,
+        "iou": 0.013281833220902577,
+        "accuracy": 0.5597200393676758,
+        "sensitivity": 0.020863907519524667,
+        "specificity": 0.6733739820028128,
+        "precision": 0.03421575357197112,
+        "f1_score": 0.02587299635808535,
+        "hausdorff_distance": 18.171477718296195,
+        "surface_distance": 4.992920723562598,
+        "volume_similarity": 0.0
+      },
+      "epochs_completed": 4,
+      "training_time_minutes": 1.7122286518414815
+    },
+    "unetr": {
+      "model_name": "unetr",
+      "best_dice": 0.14662500358688357,
+      "final_metrics": {
+        "dice": 0.14662500358688357,
+        "iou": 0.08502150771967709,
+        "accuracy": 0.5706567764282227,
+        "sensitivity": 0.18725631118542424,
+        "specificity": 0.6646616995542043,
+        "precision": 0.178682844416824,
+        "f1_score": 0.14662500100315215,
+        "hausdorff_distance": 39.509169940465455,
+        "surface_distance": 19.10169744036895,
+        "volume_similarity": 0.0
+      },
+      "epochs_completed": 3,
+      "training_time_minutes": 1.333703382809957
+    },
+    "unetr_plus": {
+      "model_name": "unetr_plus",
+      "best_dice": 0.04577692347173683,
+      "final_metrics": {
+        "dice": 0.04577692347173683,
+        "iou": 0.023989988560362878,
+        "accuracy": 0.48979949951171875,
+        "sensitivity": 0.040889063124658544,
+        "specificity": 0.5706709545963281,
+        "precision": 0.052030809391527905,
+        "f1_score": 0.045776921007864416,
+        "hausdorff_distance": 19.401340419529227,
+        "surface_distance": 6.406858449483614,
+        "volume_similarity": 0.0
+      },
+      "epochs_completed": 3,
+      "training_time_minutes": 1.3150556206703186
+    },
+    "swin_unetr": {
+      "model_name": "swin_unetr",
+      "best_dice": 0.09950755168765525,
+      "final_metrics": {
+        "dice": 0.09950755168765525,
+        "iou": 0.05388978757817281,
+        "accuracy": 0.4485282897949219,
+        "sensitivity": 0.11692108239950785,
+        "specificity": 0.5241918890913115,
+        "precision": 0.10077278810265822,
+        "f1_score": 0.09950754841194848,
+        "hausdorff_distance": 35.393850686574154,
+        "surface_distance": 10.758143421877072,
+        "volume_similarity": 0.0
+      },
+      "epochs_completed": 3,
+      "training_time_minutes": 1.3663478255271913
+    },
+    "primus": {
+      "model_name": "primus",
+      "best_dice": 0.10766764928076578,
+      "final_metrics": {
+        "dice": 0.10766764928076578,
+        "iou": 0.060347554719507895,
+        "accuracy": 0.46755218505859375,
+        "sensitivity": 0.10520788056706765,
+        "specificity": 0.5150074055643611,
+        "precision": 0.11041342740695628,
+        "f1_score": 0.10766764678392601,
+        "hausdorff_distance": 19.39077040173475,
+        "surface_distance": 5.544322310488781,
+        "volume_similarity": 0.24774838508225858
+      },
+      "epochs_completed": 3,
+      "training_time_minutes": 1.410287364323934
+    },
+    "slim_unetr": {
+      "model_name": "slim_unetr",
+      "best_dice": 0.13625454204569193,
+      "final_metrics": {
+        "dice": 0.13625454204569193,
+        "iou": 0.07892308119658469,
+        "accuracy": 0.5350894927978516,
+        "sensitivity": 0.12613680729940435,
+        "specificity": 0.5980677216582815,
+        "precision": 0.14859020496449135,
+        "f1_score": 0.1362545395649162,
+        "hausdorff_distance": 19.39077040173475,
+        "surface_distance": 5.1820576637430715,
+        "volume_similarity": 0.0
+      },
+      "epochs_completed": 3,
+      "training_time_minutes": 1.386511460940043
+    },
+    "es_unet": {
+      "model_name": "es_unet",
+      "error": "Model time limit exceeded: 3.3 minutes",
+      "status": "timeout"
+    },
+    "rwkv_unet": {
+      "model_name": "rwkv_unet",
+      "best_dice": 0.3005445112908539,
+      "final_metrics": {
+        "dice": 0.3005445112908539,
+        "iou": 0.2153968811035074,
+        "accuracy": 0.21548843383789062,
+        "sensitivity": 0.49999999999995537,
+        "specificity": 9.15527343749965e-05,
+        "precision": 0.2153968811035074,
+        "f1_score": 0.3005445091924671,
+        "hausdorff_distance": 19.509383082155274,
+        "surface_distance": 5.260443124969328,
+        "volume_similarity": 0.0
+      },
+      "epochs_completed": 3,
+      "training_time_minutes": 2.5337722063064576
+    },
+    "mamba_unet": {
+      "model_name": "mamba_unet",
+      "best_dice": 0.3005445112908539,
+      "final_metrics": {
+        "dice": 0.3005445112908539,
+        "iou": 0.2153968811035074,
+        "accuracy": 0.21539688110351562,
+        "sensitivity": 0.49999999999995537,
+        "specificity": 0.0,
+        "precision": 0.2153968811035074,
+        "f1_score": 0.3005445091924671,
+        "hausdorff_distance": 19.509383082155274,
+        "surface_distance": 5.260443124969328,
+        "volume_similarity": 0.0
+      },
+      "epochs_completed": 3,
+      "training_time_minutes": 2.5292880098025003
+    },
+    "stacked_unet": {
+      "model_name": "stacked_unet",
+      "best_dice": 0.015125268381592772,
+      "final_metrics": {
+        "dice": 0.015125268381592772,
+        "iou": 0.007679552128181584,
+        "accuracy": 0.6895465850830078,
+        "sensitivity": 0.00978547652883571,
+        "specificity": 0.8602832380659242,
+        "precision": 0.0368581676864533,
+        "f1_score": 0.015125266716189564,
+        "hausdorff_distance": 19.269420078413777,
+        "surface_distance": 4.327617766452718,
+        "volume_similarity": 0.0
+      },
+      "epochs_completed": 5,
+      "training_time_minutes": 2.1366726597150167
+    },
+    "multiscale_unet": {
+      "model_name": "multiscale_unet",
+      "best_dice": 0.004969157131703232,
+      "final_metrics": {
+        "dice": 0.004969157131703232,
+        "iou": 0.002497003291258382,
+        "accuracy": 0.7762565612792969,
+        "sensitivity": 0.0025612509908231685,
+        "specificity": 0.9868962665563895,
+        "precision": 0.12325143583853528,
+        "f1_score": 0.004969156841185634,
+        "hausdorff_distance": 20.498696025693206,
+        "surface_distance": 4.16078095346907,
+        "volume_similarity": 0.0
+      },
+      "epochs_completed": 5,
+      "training_time_minutes": 2.1342476765314737
+    }
+  },
+  "summary": {
+    "total_models_attempted": 15,
+    "models_completed": 13,
+    "best_model": "lightweight_unet3d",
+    "best_dice_score": 0.3005445112908539,
+    "completed_models": [
+      "unet",
+      "unet3d",
+      "lightweight_unet3d",
+      "nnu_net",
+      "unetr",
+      "unetr_plus",
+      "swin_unetr",
+      "primus",
+      "slim_unetr",
+      "rwkv_unet",
+      "mamba_unet",
+      "stacked_unet",
+      "multiscale_unet"
+    ]
+  }
+}

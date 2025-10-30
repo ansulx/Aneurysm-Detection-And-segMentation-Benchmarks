@@ -1,0 +1,27 @@
+Medical Image Segmentation Benchmark Results
+==================================================
+
+Dataset: 6 valid subjects
+Subjects with aneurysms: 6
+
+Model Results:
+------------------------------
+unet                 | Dice: 0.0279 | Time: 2.2min
+unet3d               | Dice: 0.0148 | Time: 2.1min
+lightweight_unet3d   | Dice: 0.3005 | Time: 2.5min
+attention_unet       | Dice: 0.0000 | Time: 0.8min
+nnu_net              | Dice: 0.0259 | Time: 1.7min
+unetr                | Dice: 0.1466 | Time: 1.3min
+unetr_plus           | Dice: 0.0458 | Time: 1.3min
+swin_unetr           | Dice: 0.0995 | Time: 1.4min
+primus               | Dice: 0.1077 | Time: 1.4min
+slim_unetr           | Dice: 0.1363 | Time: 1.4min
+es_unet              | Dice: 0.0000 | Time: 0.0min
+rwkv_unet            | Dice: 0.3005 | Time: 2.5min
+mamba_unet           | Dice: 0.3005 | Time: 2.5min
+stacked_unet         | Dice: 0.0151 | Time: 2.1min
+multiscale_unet      | Dice: 0.0050 | Time: 2.1min
+
+Best Model: lightweight_unet3d
+Best Dice Score: 0.3005
+Models Completed: 13/15
